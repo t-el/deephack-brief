@@ -1,0 +1,19 @@
+/* Deep Hack Brief palette: terminal green on near-black (dark), deep green on paper (light). */
+:root{
+  --theme:#f6f8f6;--entry:#ffffff;--primary:#0f1a14;--secondary:#4d5c53;
+  --tertiary:#e3ebe5;--content:#18241d;--code-block-bg:#0c120f;--code-bg:#e6efe8;--border:#d5e0d8;
+  --dhb-accent:#0a8f52;
+}
+:root[data-theme="dark"]{
+  --theme:#090c0b;--entry:#111714;--primary:#e6f2ea;--secondary:#8fa397;
+  --tertiary:#1a231e;--content:#cfe0d5;--code-block-bg:#0c120f;--code-bg:#16201a;--border:#1f2b24;
+  --dhb-accent:#39e58c;
+}
+.post-content a,.toc a:hover,.breadcrumbs a:hover{color:var(--dhb-accent)}
+.post-content a{box-shadow:0 1px 0 var(--dhb-accent)}
+.logo a,.post-title,.entry-header h2{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:-.01em}
+.logo a::before{content:"> ";color:var(--dhb-accent)}
+#menu a:hover,#menu .active{color:var(--dhb-accent)}
+.post-content h2{border-left:3px solid var(--dhb-accent);padding-left:.6rem}
+.post-content code{font-size:.86em}
+.home-info .entry-content{color:var(--secondary)}
